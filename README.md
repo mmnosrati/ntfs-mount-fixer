@@ -28,7 +28,7 @@ NTFS Mount Fixer is a simple GUI tool that helps users fix NTFS partition errors
    Clone the repository to your local machine:
 
    ```bash
-   git clone https://github.com/yourusername/ntfs-mount-fixer.git
+   git clone https://github.com/mmnosrati/ntfs-mount-fixer.git
    cd ntfs-mount-fixer
    ```
 
