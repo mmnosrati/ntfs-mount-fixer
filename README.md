@@ -22,13 +22,19 @@ NTFS Mount Fixer is a simple GUI tool that helps users fix NTFS partition errors
    sudo apt update
    sudo apt install python3-tk ntfs-3g
    ```
+   On a Arch based distributions (Cachyos, etc.), you can install the required dependencies with:
+
+   ```bash
+   sudo pacman -Syu
+   sudo pacman -S ntfs-3g
+   ```
 
 2. **Clone the repository**:
    
    Clone the repository to your local machine:
 
    ```bash
-   git clone https://github.com/yourusername/ntfs-mount-fixer.git
+   git clone https://github.com/mmnosrati/ntfs-mount-fixer.git
    cd ntfs-mount-fixer
    ```
 
@@ -38,6 +44,10 @@ NTFS Mount Fixer is a simple GUI tool that helps users fix NTFS partition errors
 
    ```bash
    python3 main.py
+   ```
+   Or
+   ```bash
+   uv run main.py
    ```
 
 ## Usage
@@ -71,6 +81,11 @@ The program retrieves all available partitions using the `lsblk` command and all
 
   ```bash
   sudo apt install ntfs-3g
+  ```
+  On a Arch based distributions:
+
+  ```bash
+  sudo pacman -S ntfs-3g
   ```
 
 - **Permissions issues**:  
